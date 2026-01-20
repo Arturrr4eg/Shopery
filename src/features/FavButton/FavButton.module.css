@@ -1,0 +1,11 @@
+.wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.button {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+

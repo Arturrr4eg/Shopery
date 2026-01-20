@@ -1,0 +1,47 @@
+a, a:visited {
+  text-decoration: none;
+  color: var(--gray-4);
+}
+
+.locationLink{
+  position: relative;
+}
+
+.locationLink::before{
+  content: url("/icons/MapPin.svg");
+  display: block;
+  position: absolute;
+  left: -7%;
+}
+
+.container {
+  padding-block: 10px;
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  font-weight: 400;
+  font-size: 12px;
+  align-items: center;
+  color: var(--gray-6);
+  border-bottom: 1px solid var(--gray-1);
+}
+
+.secondContainer{
+  display: flex;
+  gap:20px;
+  align-items: center;
+}
+
+.thirdContainer{
+  display: flex;
+  gap: 10px;
+}
+
+@media (max-width: 678px) {
+  .container{
+    flex-wrap: wrap;
+    justify-content: center;
+    column-gap: 150px;
+    row-gap: 16px;
+  }
+}

@@ -1,0 +1,84 @@
+.phone{
+  font-weight: 500;
+  color: var(--white-color);
+}
+
+.secondContainer{
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.navList{
+  display: flex;
+  gap: 32px;
+  font-weight: 500;
+  color: var(--gray-4);
+}
+
+.navItem{
+
+}
+
+.active{
+  color: var(--white-color);
+}
+
+.mainContainer{
+  position: relative;
+  padding-block: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  background-color: var(--gray-8);
+
+}
+
+.thirdContainer{
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.burgerBtn {
+  display: none;
+  height: 32px;
+  width: 32px;
+  background-image: url("/icons/Burger.svg");
+  font-size: 28px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+html {
+  overflow-x: hidden;
+}
+
+
+@media (max-width: 768px) {
+  .burgerBtn{
+    display: flex;
+  }
+
+  .navList{
+    display: flex;
+    position: absolute;
+    top: 100%;
+    flex-direction: column;
+    right: 0;
+    transform: translateX(100%);
+    transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+    width: 150px;
+    padding: 10px 20px;
+    background: white;
+    box-shadow: -2px 0 10px rgba(0,0,0,0.1);
+    /* Оставляем right: 0 для позиционирования */
+    z-index: 100;
+
+  }
+
+  .isOpen{
+    transform: translateX(0);
+  }
+}
+

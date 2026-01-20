@@ -1,0 +1,38 @@
+.featuredProductsContainer{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 150px;
+  margin-inline: 20px;
+  flex-wrap: wrap;
+}
+
+.featuredProductsTitle{
+  color: var(--gray-9);
+  font-size: 40px;
+  line-height: 1.2;
+  font-weight: 600;
+}
+
+.featuredProductsTitleLine{
+  margin: 100px 0 50px 0;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.line{
+  height: 4px;
+  width: 56px;
+  background-color: var(--primary-color);
+}
+
+@media (max-width: 465px) {
+  .featuredProductsTitle{
+    font-size: 32px;
+  }
+
+}

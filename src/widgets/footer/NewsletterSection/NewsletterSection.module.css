@@ -1,0 +1,27 @@
+.mainContainer{
+  height: 165px;
+  background-color: #F7F7F7;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+h3{
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--gray-9);
+}
+
+p{
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--gray-4);
+}
+
+@media (max-width: 900px) {
+  .mainContainer{
+    
+  }
+}

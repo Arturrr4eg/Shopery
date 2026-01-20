@@ -1,0 +1,31 @@
+.wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.button {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.badge {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+
+  width: 18px;
+  height: 18px;
+
+  background-color: var(--hard-primary-color);
+  color: white;
+
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-size: 10px;
+  font-weight: 500;
+  pointer-events: none;
+}

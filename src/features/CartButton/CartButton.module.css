@@ -1,0 +1,61 @@
+/* Контейнер — кнопка слева, текст справа */
+.container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Блок кнопки с бейджем */
+.wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+/* Кнопка корзины */
+.button {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+/* Красный круг с количеством */
+.badge {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+
+  width: 18px;
+  height: 18px;
+
+  background-color: var(--hard-primary-color);
+  color: white;
+
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-size: 10px;
+  font-weight: bold;
+  pointer-events: none;
+}
+
+/* Правая часть */
+.info {
+  display: flex;
+  flex-direction: column;
+}
+
+.title {
+  font-size: 11px;
+  font-weight: 400;
+  color: var(--gray-7);
+  line-height: 1.2;
+}
+
+.total {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--gray-9);
+  line-height: 1;
+}

@@ -1,0 +1,83 @@
+@font-face {
+  font-family: 'Poppins';
+  src: url("./fonts/Poppins-Regular.woff2") format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Poppins';
+  src: url("./fonts/Poppins-Bold.woff2") format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Poppins';
+  src: url("./fonts/Poppins-Light.woff2") format('woff2');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Poppins';
+  src: url("./fonts/Poppins-SemiBold.woff2") format('woff2');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Poppins';
+  src: url("./fonts/Poppins-Medium.woff2") format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+
+:root{
+  --soft-primary-color: #84D187;
+  --primary-color: #00B207;
+  --hard-primary-color: #2C742F;
+  --warning-color: #FF8A00;
+  --danger-color: #EA4B48;
+  --white-color: #FFFFFF;
+
+  --gray-05: #F2F2F2;
+  --gray-1: #E6E6E6;
+  --gray-2: #CCCCCC;
+  --gray-3: #B3B3B3;
+  --gray-4: #999999;
+  --gray-5: #808080;
+  --gray-6: #666666;
+  --gray-7: #4D4D4D;
+  --gray-8: #333333;
+  --gray-9: #1A1A1A;
+
+  --green-05: #E2F2EE;
+  --green-1: #DAE5DA;
+  --green-2: #B4CCB4;
+  --green-3: #96B297;
+  --green-4: #7A997C;
+  --green-5: #618062;
+  --green-6: #406B42;
+  --green-7: #2B572E;
+  --green-8: #173B1A;
+  --green-9: #002603;
+
+  --breakpoint-mobile: 375px;
+  --breakpoint-tablet: 768px;
+  --breakpoint-desktop: 1024px;
+  --breakpoint-wide: 1440px;
+
+
+}
+
+body{
+  font-family: Poppins;
+}
+

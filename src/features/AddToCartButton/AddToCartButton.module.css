@@ -1,0 +1,15 @@
+.btn:hover{
+  .circle{
+    fill: var(--primary-color);
+    transition: 0.5s;
+  }
+
+  .path{
+    stroke: var(--white-color);
+    transition: 0.5s;
+  }
+}
+
+.btn:hover{
+
+}

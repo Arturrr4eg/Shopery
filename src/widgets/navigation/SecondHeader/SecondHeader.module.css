@@ -1,0 +1,30 @@
+.container {
+  display: flex;
+  justify-content: space-around;
+  padding-block: 12px;
+  align-items: center;
+}
+.secondContainer{
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.separator {
+  width: 1px;        /* толщина полосы */
+  height: 25px;      /* высота, подбери под свой контент */
+  background-color: var(--gray-2); /* цвет полосы */
+}
+
+@media (max-width: 768px) {
+  .inputContainer{
+    order: 3;
+  }
+
+  .container{
+    flex-wrap: wrap;
+    justify-content: center;
+    column-gap: 24px;
+    row-gap: 20px;
+  }
+}
